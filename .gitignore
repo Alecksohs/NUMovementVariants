@@ -6,4 +6,6 @@
 !README.md
 !Packages/
 Packages/*
-!Packages/com.nessie.udon.movement/*
+Packages/*
+!Packages/com.nessie.udon.movement/
+!Packages/com.nessie.udon.movement/**
